@@ -38,8 +38,10 @@ with eligible cross-border consumer disputes.
 Contact your credit card issuer about disputing charges for paid but
 undelivered services.
 
-Certain billing disputes require written notice within 60 days of the
-statement containing the disputed charge.
+For eligible billing errors, the creditor must receive written notice
+within 60 days after sending the first statement reflecting the error.
+
+- [Regulation Z — 12 CFR 1026.13](https://www.consumerfinance.gov/rules-policy/regulations/1026/13/)
 
 - [CFPB — Refund and credit card disputes](https://www.consumerfinance.gov/ask-cfpb/how-can-i-get-a-refund-on-a-product-or-service-i-purchased-with-my-credit-card-en-1969/)
 - [CFPB — Submit a consumer complaint](https://www.consumerfinance.gov/complaint/)
