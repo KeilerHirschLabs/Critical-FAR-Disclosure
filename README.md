@@ -38,8 +38,13 @@ with eligible cross-border consumer disputes.
 Contact your credit card issuer about disputing charges for paid but
 undelivered services.
 
-For eligible billing errors, the creditor must receive written notice
-within 60 days after sending the first statement reflecting the error.
+For eligible billing errors, written notice must reach the creditor
+at its designated billing-error address within 60 days after it
+transmitted the first statement reflecting the alleged error.
+
+Identify your account and describe the disputed charge, including
+the reason, date and amount where possible. Electronic notices may
+qualify if expressly accepted by the creditor.
 
 - [Regulation Z — 12 CFR 1026.13](https://www.consumerfinance.gov/rules-policy/regulations/1026/13/)
 
